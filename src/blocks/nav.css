@@ -8,7 +8,7 @@
 }
 
 .nav__link {
-  color: #ffffff;
+  color: var(--color-white);
   text-decoration: none; /* Quitamos subrayado */
   position: relative; /* Para el subrayado dinamico */
 
@@ -27,7 +27,7 @@
   width: 0;
   height: 2px;
 
-  background: #e0b14a;
+  background: var(--color-yellow);
   transition: width 0.3s ease;
 }
 

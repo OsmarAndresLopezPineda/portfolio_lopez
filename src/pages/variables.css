@@ -1,0 +1,29 @@
+:root {
+  /* Color de Fondo */
+  --color-background-a: #060f26;
+  --color-background-b: #16325c;
+  --color-background-1: #0d2858;
+  --color-background-2: #1f4188;
+
+  /* Color de Texto */
+  --color-white: #ffffff;
+  --color-grey: #bbbbbb;
+  --color-yellow-1: #ffb200;
+  --color-yellow-2: #ff9900;
+
+  /* Color Apps */
+  --color-email-1: #2197bd;
+  --color-email-2: #085bb1;
+
+  --color-whatsapp-1: #25d366;
+  --color-whatsapp-2: #00752b;
+
+  --color-github-1: #25262f;
+  --color-github-2: #0c0d16;
+
+  --color-linkedin-1: #0a66c2;
+  --color-linkedin-2: #002f5f;
+
+  /* Color icons */
+  --color-python: #ffd43b;
+}

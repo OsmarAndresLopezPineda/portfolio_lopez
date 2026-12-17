@@ -1,0 +1,18 @@
+/* Cargamos el estandar de nuestra pagina*/
+@import url("../../vendor/normalize.css");
+@import url("../../vendor/fonts.css");
+
+/* Variables globales */
+@import url("./variables.css");
+
+/* Tags Icons */
+@import url("../../src/blocks/tag.css");
+
+/* Cargamos las partes de nuestra pagina */
+@import url("../blocks/page.css");
+@import url("../blocks/buttons.css");
+@import url("../blocks/header.css");
+@import url("../blocks/nav.css");
+@import url("../blocks/contact.css");
+@import url("../blocks/projects.css");
+@import url("../blocks/footer.css");

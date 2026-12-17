@@ -1,8 +1,7 @@
 .contact {
   display: grid;
   box-sizing: border-box;
-
-  margin: 3vw;
+  margin: 1.25rem;
   gap: 3vw;
 
   grid-template-areas:
@@ -21,43 +20,59 @@
   border-radius: 16px;
 
   border: none;
-  background-color: #808080;
+  background-color: var(--color-grey);
 }
 
 .card--email {
   grid-area: email;
-  background: linear-gradient(180deg, #2197bd, #085bb1);
+  background: linear-gradient(
+    180deg,
+    var(--color-email-1),
+    var(--color-email-2)
+  );
 }
 
 .card--email:hover {
-  background: #085bb1;
+  background: var(--color-email-2);
 }
 
 .card--whatsapp {
   grid-area: whatsapp;
-  background: linear-gradient(180deg, #25d366, #00752b);
+  background: linear-gradient(
+    180deg,
+    var(--color-whatsapp-1),
+    var(--color-whatsapp-2)
+  );
 }
 
 .card--whatsapp:hover {
-  background: #00752b;
+  background: var(--color-whatsapp-2);
 }
 
 .card--github {
   grid-area: github;
-  background: linear-gradient(180deg, #25262f, #0c0d16);
+  background: linear-gradient(
+    180deg,
+    var(--color-github-1),
+    var(--color-github-2)
+  );
 }
 
 .card--github:hover {
-  background: #0c0d16;
+  background: var(--color-github-2);
 }
 
 .card--linkedin {
   grid-area: linkedin;
-  background: linear-gradient(180deg, #0a66c2, #002f5f);
+  background: linear-gradient(
+    180deg,
+    var(--color-linkedin-1),
+    var(--color-linkedin-2)
+  );
 }
 
 .card--linkedin:hover {
-  background: #002f5f;
+  background: var(--color-linkedin-2);
 }
 
 .card__icon {
@@ -75,7 +90,7 @@
 }
 
 .card__title {
-  color: #ffffff;
+  color: var(--color-white);
   /* Posicionamiento mobile*/
   margin: 0;
   margin-bottom: 8px;
@@ -84,7 +99,7 @@
 }
 
 .card__data {
-  color: #ffffff;
+  color: var(--color-white);
   /* Posicionamiento mobile*/
   margin: 0;
 
@@ -94,7 +109,7 @@
 .card__data-message {
   display: none;
 
-  color: #bbbbbb;
+  color: var(--color-grey);
   font-size: 0.7em;
   /* Posicionamiento mobile*/
   margin: 0;
@@ -107,6 +122,9 @@
 
 /* Espacio tablet */
 @media screen and (min-width: 544px) {
+  .contact {
+    margin: 2rem;
+  }
   .card__icon {
     width: 5rem;
   }
@@ -118,18 +136,17 @@
 
 /* Espacio Desktop */
 @media screen and (min-width: 1024px) {
-  .card {
-    padding: 1rem;
-  }
-
   .contact {
-    margin: 1.5rem;
+    margin: 1.5rem 10rem;
     gap: 1.5rem;
 
     grid-template-areas:
       "email email whatsapp whatsapp"
       "email email linkedin linkedin"
       "github github github github";
+  }
+  .card {
+    padding: 1rem;
   }
   .card__icon {
     position: relative;
